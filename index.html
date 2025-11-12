@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DB.Canvia el teu estat d’ànim!</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Merriweather:wght@400;700&family=Oswald:wght@400;700&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Estils -->
+  <link rel="stylesheet" href="estilos.css" />
+
+  <!-- Favicon -->
+  <link id="favicon" rel="icon" type="image/png">
+</head>
+<body class="mood-initial font-happy">
+  <header class="container">
+    <!-- 👇 Afegim la classe amb l’animació d’acordió -->
+    <h1 class="accordion-title">Canvia el teu estat d’ànim!</h1>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <p class="lead">
+        <span class="static">Avui em sento…</span>
+        <span id="moodText" class="dynamic"></span>
+      </p>
+
+      <div id="imageWrap" class="image-wrap no-image" aria-label="Sense imatge d’estat">
+        <img id="moodImage" alt="Imatge de l’estat d’ànim actual" />
+      </div>
+
+      <div class="buttons" role="group" aria-label="Canvi d’estat d’ànim">
+        <button class="btn" data-mood="happy" aria-pressed="false">Feliç</button>
+        <button class="btn" data-mood="sad" aria-pressed="false">Trist</button>
+        <button class="btn" data-mood="angry" aria-pressed="false">Enfadat</button>
+        <button class="btn" data-mood="chill" aria-pressed="false">Relaxat</button>
+        <button class="btn btn-reset" id="resetBtn">Reinicia</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <small>Demo d’estats d’ànim · HTML · CSS · JS</small>
+  </footer>
+
+  <script src="Mood Switcher.js"></script>
+</body>
+</html>
